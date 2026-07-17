@@ -1,0 +1,28 @@
+{
+  "name": "meetdavehq/php-unique-slug",
+  "description": "Generate URL-safe unique slugs in PHP (title → slug, slug-2, slug-3…)",
+  "type": "library",
+  "license": "MIT",
+  "keywords": ["slug", "slugify", "unique-slug", "seo", "url", "php", "cms"],
+  "homepage": "https://meetdave.space",
+  "authors": [
+    {
+      "name": "Dave",
+      "email": "olumefundavid@gmail.com",
+      "homepage": "https://meetdave.space"
+    }
+  ],
+  "support": {
+    "issues": "https://github.com/meetdavehq/php-unique-slug/issues",
+    "source": "https://github.com/meetdavehq/php-unique-slug"
+  },
+  "require": {
+    "php": ">=8.1",
+    "ext-mbstring": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "Meetdavehq\\Slug\\": "src/"
+    }
+  }
+}
